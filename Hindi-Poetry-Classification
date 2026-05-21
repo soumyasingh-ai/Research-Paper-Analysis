@@ -1,0 +1,215 @@
+##  Research Paper
+
+**Automatic Extraction of Similar Poetry for Study of Literary Texts: An Experiment on Hindi Poetry**
+
+-  Journal: ETRI Journal
+-  Year: 2022
+-  DOI: https://doi.org/10.4218/etrij.2019-0396
+
+> Research Paper Review & Understanding using NLP and Machine Learning Techniques
+
+
+##  Overview
+
+This repository contains my study and understanding of the research paper:
+
+**“Automatic Extraction of Similar Poetry for Study of Literary Texts: An Experiment on Hindi Poetry”**
+
+The paper explores how **Natural Language Processing (NLP)** and **Machine Learning (ML)** techniques can be used to automatically classify Hindi poems based on their emotional category (*Rasa*).
+
+The research mainly focuses on:
+- Hindi Poetry Classification
+- Emotion Detection in Poems
+- Literary Text Analysis
+- Semantic Understanding using Word Embeddings
+
+
+##  Objective of the Research
+
+The main objective of this research is to:
+
+- Automatically classify Hindi poems into emotional categories
+- Extract similar poems from large poetry repositories
+- Improve literary analysis using computational methods
+- Build intelligent poetry retrieval systems
+
+
+##  Rasa Categories Used
+
+The paper classifies poems into four major Rasas:
+
+| Rasa | Meaning |
+|---|---|
+| Bhakti | Devotion |
+| Hasya | Humor |
+| Shringar | Love/Romance |
+| Veer | Heroism |
+
+
+##  Dataset Information
+
+The researchers created:
+
+-  **945 manually labeled Hindi poems**
+-  **37,717 Hindi poems corpus**
+-  Poems collected from Hindi literary websites
+
+The poems were annotated with the help of Hindi literature experts.
+
+
+##  NLP Techniques Used
+
+The following NLP techniques were explored in the paper:
+
+- TF-IDF (Term Frequency–Inverse Document Frequency)
+- Class-based TF-IDF
+- Bag of Words (BOW)
+- Latent Semantic Analysis (LSA)
+- Hindi WordNet
+- Word2Vec Embeddings
+
+
+##  Machine Learning Models Used
+
+Different classifiers were tested:
+
+- Support Vector Machine (SVM)
+- Naive Bayes
+- Decision Tree
+- Random Forest
+- K-Nearest Neighbors (KNN)
+- Gradient Boosting Machine (GBM)
+
+ **Best Performance:** SVM + Poetry-trained Word2Vec
+
+
+##  Key Findings
+
+- Poetry-specific Word2Vec embeddings performed significantly better than general embeddings.
+- Semantic relationships are very important in poetry analysis.
+- Hindi poetry can be effectively analyzed using NLP methods.
+- The proposed model achieved approximately **90% F1-score**.
+
+
+##  Important Concepts Learned
+
+Through this paper, I explored:
+
+- NLP for Literary Texts
+- Feature Extraction Techniques
+- Semantic Word Representation
+- Emotion-based Text Classification
+- Hindi NLP Applications
+- Machine Learning for Poetry Analysis
+
+
+##  Technologies & Concepts
+
+```text
+NLP
+Machine Learning
+SVM
+Word2Vec
+TF-IDF
+Hindi WordNet
+Text Classification
+Computational Linguistics
+```
+
+
+##  Research Paper Details
+
+- **Journal:** ETRI Journal
+- **Year:** 2022
+- **DOI:** 10.4218/etrij.2019-0396
+
+
+##  Future Scope
+
+Possible future improvements:
+
+- Deep Learning Models (LSTM, Transformers)
+- BERT-based Hindi Poetry Classification
+- Multilingual Poetry Analysis
+- AI-based Poetry Recommendation Systems
+- Poetry Generation using Generative AI
+
+
+##  Personal Learning Outcome
+
+This paper helped me understand how Artificial Intelligence and NLP can be applied in the field of literature and poetry analysis.
+
+It provided insights into:
+- text preprocessing,
+- semantic analysis,
+- feature engineering,
+- and machine learning-based classification systems for Hindi language resources.
+
+
+## Important Learnings :
+
+ 1. NLP can be applied to Literature
+This paper showed that Natural Language Processing is not limited to normal text processing only — it can also be used for analyzing poetry and literary texts.
+
+
+ 2. Poetry Classification is Possible using Machine Learning
+Hindi poems can be automatically classified into emotional categories (*Rasa*) using ML models like SVM.
+
+
+3. Importance of Feature Extraction
+Techniques like:
+- TF-IDF
+- Bag of Words (BOW)
+- LSA
+- Word Embeddings
+
+play a major role in helping machines understand textual patterns.
+
+
+ 4. Domain-Specific Word Embeddings Perform Better
+A Word2Vec model trained specifically on Hindi poetry performed much better than a generic Wikipedia-trained model.
+
+This showed that:
+> domain-specific data improves semantic understanding.
+
+
+5. Semantic Relationships Matter in Poetry
+Poetry often uses words symbolically and emotionally. Understanding relationships between words is important for accurate classification.
+
+
+6. Hindi WordNet has Limitations in Poetry
+Although Hindi WordNet provides synonyms, it could not fully capture the emotional and contextual richness of poetic language.
+
+
+7. SVM is Highly Effective for Text Classification
+Among all machine learning models tested:
+- SVM achieved the best performance for Hindi poetry classification.
+
+
+ 8. Importance of Text Preprocessing
+Preprocessing steps like:
+- stopword removal,
+- stemming,
+- normalization,
+- and root-word extraction
+
+significantly improve NLP model performance.
+
+
+ 9. Computational Literary Analysis is an Emerging Field
+This paper introduced how AI and NLP can contribute to:
+- literary studies,
+- digital humanities,
+- poetry recommendation systems,
+- and intelligent retrieval systems.
+
+
+10. Context Changes Meaning in Poetry
+The same words can express different emotions depending on context.
+
+Example:
+- romantic context,
+- patriotic context,
+- devotional context.
+
+This makes poetry analysis more challenging than ordinary text classification.
